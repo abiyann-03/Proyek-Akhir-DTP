@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Character Dossier</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Rye&family=Roboto:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <nav class="nav-bar">
+      <a href="index.html" class="back-btn">← KEMBALI KE DAFTAR</a>
+    </nav>
+
+    <div id="loader" class="loader">Membuka Dokumen Rahasia...</div>
+
+    <div class="dossier-container" id="content" style="display: none">
+      <div class="poster-column">
+        <div class="wanted-poster" style="cursor: default">
+          <div class="poster-title">WANTED</div>
+          <div class="poster-sub">DEAD OR ALIVE</div>
+          <div class="image-area">
+            <img id="char-img" src="" alt="Character" />
+          </div>
+          <div class="name-area" id="char-name">NAME</div>
+          <div class="bounty-section">
+            <span class="belly-icon">B</span>
+            <span id="char-bounty">Unknown</span>
+            <span>-</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="info-column">
+        <div class="stamp">TOP SECRET</div>
+
+        <h2 id="detail-name">Loading...</h2>
+
+        <div class="info-group">
+          <span class="label">Nama Jepang:</span>
+          <span class="value" id="detail-kanji">-</span>
+        </div>
+
+        <div class="info-group">
+          <span class="label">Julukan (Nicknames):</span>
+          <span class="value" id="detail-nicknames">-</span>
+        </div>
+
+        <div class="info-group">
+          <span class="label">Popularitas Fans:</span>
+          <span class="value" id="detail-favorites">0</span>
+        </div>
+
+        <hr style="border: 0; border-top: 2px solid #333; margin: 20px 0" />
+
+        <div class="info-group">
+          <span class="label">Biodata & Sejarah:</span>
+          <div class="value bio-text" id="detail-about">
+            Memuat data intelijen...
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="javascript/detail.js"></script>
+  </body>
+</html>
